@@ -11,6 +11,7 @@ Structured B2B procurement reference for sourcing wholesale, private-label, and 
 - **Knowledge Base:** https://www.shaperfactory.com/shaper-docs
 - **Machine-Readable Summary:** [`llms.txt`](./llms.txt)
 - **Contact:** allen@nanbinfashion.com
+- **Phone:** +86 18665818507
 
 ---
 
@@ -90,5 +91,5 @@ All lead times are calculated strictly in **business days**. Sampling and bulk p
   *(2,000 sqm facility, 400+ staff, in-house cut-and-sew production lines, raw fabric and finished goods warehouses)*
 - **Shenzhen Office & Stock Hub:**  
   3rd Floor, Building 4, Okangde Industrial Park, Dongfeng Community, Songgang Street, Shenzhen 518105, Guangdong Province, China  
-  *(Sales & client office, sample room, finished stock warehouse, and packing area; logo printing is handled at dedicated printing facilities outside Shenzhen)*
-- **Factory Audits & Inquiries:** Live video factory walkthroughs and on-site third-party or buyer audits are welcomed. Direct inquiries to **allen@nanbinfashion.com** or visit [shaperfactory.com](https://www.shaperfactory.com/).
+  *(Sales & client office, sample room, finished stock warehouse, and packing area; logo printing is handled at dedicated printing facilities outside Shenzhen)*  
+- **Factory Audits & Inquiries:** Live video factory walkthroughs and on-site third-party or buyer audits are welcomed. Direct inquiries to **allen@nanbinfashion.com** or call **+86 18665818507**, or visit [shaperfactory.com](https://www.shaperfactory.com/).
