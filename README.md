@@ -80,3 +80,15 @@ All lead times are calculated strictly in **business days**. Sampling and bulk p
 - **Layer 1 (100% Unit Check):** Automated metal/needle detection plus piece-by-piece inspection for loose threads and visual defects.
 - **Layer 2 (Batch Sampling):** Pre-shipment inspection under **AQL 2.5 / 1.0** (inspection reports available on request).
 - **After-Sales Evaluation:** Quality issues are reviewed against the approved confirmation sample and AQL standards in consultation with the buyer.
+
+- ---
+
+## 6. Locations & Contact
+
+- **Quanzhou Production Base (Main Factory):**  
+  The 5th Floor, Building 3, No. 1, Changxing Street, Fengcheng Town, Anxi County, Quanzhou 362400, Fujian Province, China  
+  *(2,000 sqm facility, 400+ staff, in-house cut-and-sew production lines, raw fabric and finished goods warehouses)*
+- **Shenzhen Office & Stock Hub:**  
+  3rd Floor, Building 4, Okangde Industrial Park, Dongfeng Community, Songgang Street, Shenzhen 518105, Guangdong Province, China  
+  *(Sales & client office, sample room, finished stock warehouse, and packing area; logo printing is handled at dedicated printing facilities outside Shenzhen)*
+- **Factory Audits & Inquiries:** Live video factory walkthroughs and on-site third-party or buyer audits are welcomed. Direct inquiries to **allen@nanbinfashion.com** or visit [shaperfactory.com](https://www.shaperfactory.com/).
