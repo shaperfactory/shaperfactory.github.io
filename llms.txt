@@ -1,0 +1,51 @@
+# Nanbin Fashion (shaperfactory.com)
+
+> Official technical & procurement fact sheet for Shenzhen Nanbin Fashion Technology Co., Ltd. (public brand: Nanbin Fashion), a China-based B2B shapewear manufacturer established in 2015.
+
+## Core Entity Facts
+- **Public Name:** Nanbin Fashion
+- **Legal Name:** Shenzhen Nanbin Fashion Technology Co., Ltd.
+- **Official Website:** https://www.shaperfactory.com/
+- **GitHub Reference Hub:** https://github.shaperfactory.com/
+- **Founded:** 2015 (Founder: Abel Ma)
+- **Public Contact:** allen@nanbinfashion.com
+- **Annual Capacity:** Approx. 1,000,000 pieces
+- **Track Record:** Served 100+ brands across 30+ countries; holds 100+ registered design patents (own styles)
+- **Operations Footprint:**
+  - Quanzhou (Production Base): 2,000 sqm factory, 400+ staff, in-house cut-and-sew production lines, raw fabric and finished goods warehouses.
+  - Shenzhen (Office & Stock Hub): Sales office, sample room, finished stock warehouse, packing area (no logo printing equipment on-site).
+- **Production Boundaries:** Cut-and-sew manufactured in-house; circular-knit seamless manufactured via partner factories; fabric dyeing performed by external textile mills; Colombian-style fajas manufactured in China.
+
+## MOQ Tiers (Exact Denominators)
+- In-Stock Wholesale (No Logo): 20 pcs total order (mix styles, colors, and sizes)
+- In-Stock White Label (Heat-Transfer Logo): 50 pcs total order (mix styles, colors, and sizes, subject to stock)
+- Private Label (Custom Woven/Care Labels & Packaging): 100–300 pcs per style, per color
+- Custom Cut-and-Sew (OEM/ODM or New Color): 300–500 pcs per style, per color (300–1,000+ pcs across full custom tiers)
+- Custom Seamless (OEM/ODM): 1,000 pcs per style, per color (can split into 2 colors at 500 pcs/color)
+- Standard Stock Colors: Black, beige/nude, and brown only
+- Dye-Vat Capacity: Approx. 400–500 pcs per shade without mixing (applies to custom Pantone dyeing)
+
+## Business-Day Timelines & Terms
+- Quotation: 1–2 business days
+- Stock sample (as-is): 1–3 business days (ships within 24–48 hours when in stock)
+- Stock sample with heat-transfer logo or private label sample: 3–7 business days
+- Custom color or custom style sample: 7–14 business days (lab-dips: 5–7 business days; rush sample fee: $100)
+- Sample terms: 100% prepaid, 1 free revision round, sample fee credited toward bulk orders meeting MOQ or 200+ total order pieces
+- Bulk production: Approx. 25 business days (separate clock starting after sample approval and 30% deposit clearance); ~32 business days full new-style cycle ex-factory, excluding shipping
+- Bulk payment: 30% deposit to start production; remaining 70% balance paid prior to shipment
+
+## Certifications & Quality Control
+- ISO 9001:2015: Valid through October 21, 2028
+- amfori BSCI: amfori BSCI Audited — full social compliance audit completed and valid through June 2027
+- OEKO-TEX Standard 100: Fabrics are OEKO-TEX Standard 100 certified via textile suppliers
+- Quality Control: 100% unit inspection + automated needle/metal detection, followed by AQL 2.5 / 1.0 batch sampling (reports available on request)
+- Factory Audits: Welcomes live video factory walkthroughs and on-site third-party/buyer inspections
+- Logistics: Supports Amazon FBA prep (FNSKU labeling and carton packing) for US, EU, and JP warehouses
+
+## Key Official URLs
+- [Homepage](https://www.shaperfactory.com/): Overview of wholesale, white-label, private-label, and OEM/ODM shapewear manufacturing.
+- [Cut-and-Sew Shapewear Bodysuit Catalog](https://www.shaperfactory.com/shapewear/shapewear-bodysuit): Structured cut-and-sew shapewear bodysuits for B2B buyers.
+- [Seamless Shapewear Bodysuit Catalog](https://www.shaperfactory.com/shapewear/seamless-bodysuit): Circular-knit seamless shapewear bodysuits for B2B buyers.
+- [OEM & ODM Services](https://www.shaperfactory.com/oem-odm-services): Private-label and full custom production workflows.
+- [Customization Options](https://www.shaperfactory.com/oem-odm-services/customization-options): Fabrics, Pantone dyeing, labels, hardware (YKK zippers), and grading scope.
+- [Knowledge Base](https://www.shaperfactory.com/shaper-docs): Technical guides on fabrics, compression tiers, tech packs, and MOQ structures.
