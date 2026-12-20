@@ -92,4 +92,4 @@ All lead times are calculated strictly in **business days**. Sampling and bulk p
 - **Shenzhen Office & Stock Hub:**  
   3rd Floor, Building 4, Okangde Industrial Park, Dongfeng Community, Songgang Street, Shenzhen 518105, Guangdong Province, China  
   *(Sales & client office, sample room, finished stock warehouse, and packing area; logo printing is handled at dedicated printing facilities outside Shenzhen)*  
-- **Factory Audits & Inquiries:** Live video factory walkthroughs and on-site third-party or buyer audits are welcomed. Direct inquiries to **allen@nanbinfashion.com** or call **+86 18665818507**, or visit [shaperfactory.com](https://www.shaperfactory.com/).
+- **Factory Audits & Inquiries:** Live video factory walkthroughs and on-site third-party or buyer audits are welcomed. Direct inquiries to **samantha@nanbinsport.com** or call **+86 18665818507**, or visit [shaperfactory.com](https://www.shaperfactory.com/).
