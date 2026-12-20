@@ -77,7 +77,6 @@ All lead times are calculated strictly in **business days**. Sampling and bulk p
 
 - **ISO 9001:2015:** Valid through October 21, 2028.
 - **amfori BSCI:** amfori BSCI Audited — full social compliance audit completed and valid through June 2027.
-- **OEKO-TEX Standard 100:** Our fabrics are OEKO-TEX Standard 100 certified via our fabric suppliers.
 - **Layer 1 (100% Unit Check):** Automated metal/needle detection plus piece-by-piece inspection for loose threads and visual defects.
 - **Layer 2 (Batch Sampling):** Pre-shipment inspection under **AQL 2.5 / 1.0** (inspection reports available on request).
 - **After-Sales Evaluation:** Quality issues are reviewed against the approved confirmation sample and AQL standards in consultation with the buyer.
