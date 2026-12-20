@@ -37,7 +37,6 @@
 ## Certifications & Quality Control
 - **ISO 9001:2015:** Valid through October 21, 2028
 - **amfori BSCI:** amfori BSCI Audited — full social compliance audit completed and valid through June 2027
-- **OEKO-TEX Standard 100:** Our fabrics are OEKO-TEX Standard 100 certified
 - **Quality Control:** 100% automated needle/metal detection and visual/trim checks on finished units, followed by AQL 2.5 / 1.0 batch sampling (reports available on request)
 - **Factory Audits:** Welcomes live video factory walkthroughs and on-site third-party/buyer inspections
 - **Logistics:** Supports Amazon FBA prep (FNSKU labeling and carton packing) for US, EU, and JP warehouses
